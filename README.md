@@ -1,6 +1,9 @@
 # chinto-player-release
 Chinto Player is an advanced Windows music player built with Python and KivyMD, focused on performance and stability. Designed with performance in mind, delivering smooth playback, efficient resource usage, and a clean, modern UI.
 
+## NOTE
+I will publish the source code once I finish refactoring and documentation
+
 ## UI Showcase
 ### Startup
 <img width="1054" height="1012" alt="Screenshot 2026-10-28 234446" src="https://github.com/user-attachments/assets/7f262303-3cd9-4d62-90cd-5868f3e8a990" />
