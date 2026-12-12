@@ -25,3 +25,12 @@ I will publish the source code once I finish refactoring and documentation
 4. Album
   <img width="1654" height="1000" alt="Screenshot 2026-10-29 001721" src="https://github.com/user-attachments/assets/b21ad97b-88a1-4267-b62b-9f5218dcd2fd" />
 
+## NEW MATERIAL SUPPORT AND VISUALIZATIONS
+1. Acrylic
+   <img width="1670" height="956" alt="Screenshot 2026-12-12 032555" src="https://github.com/user-attachments/assets/4f55bffd-16df-4b28-b531-629fc413157c" />
+
+2. Mica
+  <img width="1670" height="956" alt="Screenshot 2026-12-12 032857" src="https://github.com/user-attachments/assets/34bea365-b8d8-466a-b101-4c488d77d63a" />
+
+3. Mica Alt
+   <img width="1670" height="956" alt="Screenshot 2026-12-12 033011" src="https://github.com/user-attachments/assets/f8d1c65c-c1ba-4de0-8c7f-c3c695637f21" />
